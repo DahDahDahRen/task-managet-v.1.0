@@ -163,6 +163,48 @@ a {
   line-height: 1.2;
 }
 
+.card-list-container {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.card-component {
+  border: 1px solid var(--color-02);
+  height: 130px;
+  padding: 24px;
+  border-radius: 8px;
+  background-color: var(--color-01);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 8px;
+}
+
+.card-title {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.2px;
+  color: var(--color-03);
+}
+
+.card-count {
+  font-size: 28px;
+  line-height: 1.2;
+  letter-spacing: -0.25px;
+}
+
+.card-sub-title {
+  font-size: 14px;
+  line-height: 1.2;
+  letter-spacing: 0px;
+}
+
 /* Utility */
 .f-justify-space-between {
   justify-content: space-between;

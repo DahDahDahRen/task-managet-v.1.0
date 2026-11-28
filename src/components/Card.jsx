@@ -1,7 +1,3 @@
-export default function Card() {
-  return (
-    <div>
-      <p>Card</p>
-    </div>
-  );
+export default function Card({ children }) {
+  return <div className="card-component">{children}</div>;
 }

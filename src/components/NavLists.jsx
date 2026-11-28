@@ -1,7 +1,3 @@
-export default function NavLists() {
-  return (
-    <ul>
-      <p>Navigation list!</p>
-    </ul>
-  );
+export default function NavLists({ children }) {
+  return <ul className="navbar-list-container">{children}</ul>;
 }

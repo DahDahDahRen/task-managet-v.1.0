@@ -23,6 +23,8 @@
 
   --color-15: #faf8ff;
   --color-16: #1a1b23;
+
+  --color-17: #f3f2fe;
 }
 
 *,
@@ -45,7 +47,7 @@ h3 {
   line-height: 1.2;
 }
 
-ol {
+li {
   list-style: none;
 }
 
@@ -93,9 +95,72 @@ a {
   line-height: 1;
 }
 
+.nav-item {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0px;
+
+  padding: 8px 12px;
+  margin-bottom: 6px;
+
+  display: flex;
+  gap: 10px;
+
+  color: var(--color-03);
+}
+
+.active-nav-item {
+  background-color: var(--color-17);
+  color: var(--color-04);
+  border-radius: 8px;
+}
+
 .main-container {
   background-color: var(--color-15);
   padding: 32px;
+}
+
+.main-content-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 32px;
+}
+
+.main-content-heading {
+  font-size: 28px;
+  letter-spacing: -0.25px;
+  line-height: 1.2;
+  color: var(--color-16);
+
+  margin-bottom: 4px;
+}
+
+.main-content-subheading {
+  font-size: 14px;
+  line-height: 1.2;
+  letter-spacing: 0px;
+}
+
+.main-content-button {
+  cursor: pointer;
+
+  background-color: var(--color-04);
+  color: var(--color-01);
+
+  height: 40px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+
+  display: flex;
+  gap: 8px;
+
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.2;
 }
 
 /* Utility */

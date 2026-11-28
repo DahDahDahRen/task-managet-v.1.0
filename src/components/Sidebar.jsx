@@ -1,23 +1,41 @@
-import SideBarIcon from "./SideBarIcon";
+import NavLists from "./NavLists";
+import NavItem from "./NavItem";
+import NavFooter from "./NavFooter";
+import NavLogo from "./NavLogo";
+import { IconOverView, IconTasks, IconNewTask } from "../icon/Icon";
 
 export default function Sidebar() {
+  //* Navigation item content
+  const navListItem = [
+    { id: 1, text: "overview", icon: <IconOverView />, status: true },
+    { id: 2, text: "tasks", icon: <IconTasks />, status: false },
+    { id: 3, text: "new task", icon: <IconNewTask />, status: false },
+  ];
+
   return (
+    // Navigation component
     <nav className="sidebar-container bl-r-1">
       <div className="sidebar-content">
         <div className="content">
-          <div className="sidebar-content-style p-b-32">
-            <SideBarIcon />
-            <p className="sidebar-heading">Simple Tasks v1.0</p>
-          </div>
+          <NavLogo />
 
-          <div className="sidebar-nav-list">Nav List</div>
+          <div className="sidebar-nav-list">
+            <NavLists>
+              {navListItem.map((navItem) => (
+                <NavItem key={navItem.id} status={navItem.status}>
+                  <span>{navItem.icon}</span>
+                  <span>
+                    {navItem.text.charAt(0).toUpperCase() +
+                      navItem.text.slice(1)}
+                  </span>
+                </NavItem>
+              ))}
+            </NavLists>
+          </div>
         </div>
 
         <div className="content">
-          <div className="sidebar-content-style f-justify-space-between p-t-16 bl-t-1">
-            <p className="sidebar-footer-text">simple_tasks</p>
-            <p className="sidebar-footer-text">1.0v</p>
-          </div>
+          <NavFooter />
         </div>
       </div>
     </nav>

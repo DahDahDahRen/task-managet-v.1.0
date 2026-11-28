@@ -1,7 +1,7 @@
-export default function NavItem() {
+export default function NavItem({ children, status }) {
   return (
-    <li>
-      <p>Nav item</p>
+    <li className={!status ? "nav-item" : "nav-item active-nav-item"}>
+      {children}
     </li>
   );
 }
